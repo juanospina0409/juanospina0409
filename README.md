@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Juan%20Sebastian%20Ospina&fontSize=40&fontColor=ffffff&desc=Full%20Stack%20Developer%20%C2%B7%20Python%20%26%20React&descAlignY=72&animation=fadeIn" width="100%"/>
+<img src="./banner.svg" width="100%" alt="Juan Sebastian Ospina - Full Stack Developer"/>
 
 ## Hi there! 👋
 
