@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f2027"/>
+      <stop offset="0.5" stop-color="#203a43"/>
+      <stop offset="1" stop-color="#2c5364"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4fd1c5"/>
+      <stop offset="1" stop-color="#63b3ed"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="260" rx="16" fill="url(#bg)"/>
+  <g stroke="#4fd1c5" stroke-opacity="0.12" stroke-width="1">
+    <path d="M0 52H1200M0 104H1200M0 156H1200M0 208H1200"/>
+    <path d="M200 0V260M400 0V260M600 0V260M800 0V260M1000 0V260"/>
+  </g>
+  <g fill="#4fd1c5" fill-opacity="0.35">
+    <circle cx="200" cy="52" r="3"/><circle cx="400" cy="156" r="3"/><circle cx="800" cy="52" r="3"/><circle cx="1000" cy="208" r="3"/><circle cx="600" cy="208" r="3"/>
+  </g>
+  <text x="70" y="112" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="50" font-weight="700" fill="#ffffff">Juan Sebastian Ospina</text>
+  <rect x="72" y="132" width="120" height="4" rx="2" fill="url(#accent)"/>
+  <text x="70" y="178" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#cbd5e0">Full Stack Developer · Python &amp; React · C#/.NET</text>
+  <text x="70" y="216" font-family="Consolas, Menlo, monospace" font-size="18" fill="#4fd1c5">&gt; APIs · automation · databases · Bogotá, CO</text>
+  <text x="1130" y="150" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="110" font-weight="700" fill="#4fd1c5" fill-opacity="0.18">&lt;/&gt;</text>
+</svg>
